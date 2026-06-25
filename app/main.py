@@ -130,16 +130,16 @@ async def value_error_handler(request, exc):
 @app.on_event("startup")
 async def startup_event():
     """Run on application startup"""
-    print(f"✓ {settings.API_TITLE} v{settings.API_VERSION} starting...")
-    print(f"✓ Environment: {settings.ENVIRONMENT}")
-    print(f"✓ API Prefix: {settings.API_PREFIX}")
-    print(f"✓ Documentation available at /api/docs")
+    print(f"[OK] {settings.API_TITLE} v{settings.API_VERSION} starting...")
+    print(f"[OK] Environment: {settings.ENVIRONMENT}")
+    print(f"[OK] API Prefix: {settings.API_PREFIX}")
+    print(f"[OK] Documentation available at /api/docs")
 
 
 @app.on_event("shutdown")
 async def shutdown_event():
     """Run on application shutdown"""
-    print(f"✓ {settings.API_TITLE} shutting down...")
+    print(f"[OK] {settings.API_TITLE} shutting down...")
 
 
 # ============================================================================
